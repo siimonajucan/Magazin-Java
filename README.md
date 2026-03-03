@@ -1,6 +1,5 @@
-Aplicația are rolul de a calcula salariul unui angajat pe baza numărului de ore lucrate
-și a tarifului pe oră. Utilizatorul va introduce datele de la tastatură, iar aplicația va
-calcula și afișa salariul corespunzător.
+Aplicatia pentru gestionarea unui salon de unghii.
 
-În plus, aplicația va verifica dacă salariul obținut este mai mare de 3000 lei și va afișa
-un mesaj corespunzător în funcție de rezultat.
+Aceasta aplicatie are ca scop gestionarea eficienta a activitatii unui salon de manichiura.
+Sistemul permite administrarea inventarului de produse, programarea clientelor si gestionarea tipurilor de manichiura oferite.
+Aplicatia ajuta la: evitarea suprapunerii programarilor, monitorizarea stocului de produse, organizarea informatiilor despre cliente si optimizarea activitatii zilnice a salonului.
